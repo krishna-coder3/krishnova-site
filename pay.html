@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pay – Krishnova Labs</title><meta name="description" content="Pay Krishnova Labs by UPI.">
+<meta property="og:title" content="Pay – Krishnova Labs"><meta property="og:image" content="/assets/logo.png"><link rel="icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css"></head><body>
+<header class="nav"><div class="w"><a class="brand" href="/"><img src="/assets/logo.png" alt="Krishnova Labs home"></a>
+<nav class="links" aria-label="Main"><a href="/services">Services</a><a href="/internships">Internships</a><a href="/products">Products</a><a href="/projects">Projects</a><a href="/about">About</a><a href="/pay">Pay</a><a class="btn" href="/contact">Start a project</a></nav></div></header>
+<main><div class="w ph"><h1>Pay with UPI</h1><p class="lead">Scan the QR code with any UPI app, or use the buttons below to pay on your phone.</p></div>
+<section class="s"><div class="w grid" style="align-items:start">
+<div class="card" style="text-align:center"><a href="upi://pay?pa=krishnarajput18511@okicici&pn=krishnova_labs&tn=Krishnova%20Labs&cu=INR" aria-label="Open UPI app to pay"><img src="/assets/upi-qr.png" alt="Krishnova Labs UPI QR code" width="260" height="260" style="background:#fff;border-radius:12px;padding:8px;max-width:100%;height:auto"></a><p style="margin-top:14px">Tap the QR on a phone to open your UPI app.</p></div>
+<div class="card"><h3>UPI ID</h3><p style="color:var(--white);font:600 1.2rem Poppins;word-break:break-all" id="id">krishnarajput18511@okicici</p><p>Account name: krishnova_labs</p>
+<div class="row"><button class="btn" id="cp" type="button">Copy UPI ID</button><a class="btn g" id="open" href="upi://pay?pa=krishnarajput18511@okicici&pn=krishnova_labs&tn=Krishnova%20Labs&cu=INR">Open UPI app</a></div><small id="st" role="status" style="color:var(--mute);display:block;margin-top:10px"></small>
+<h3 style="margin-top:26px">Internship instalments</h3><div class="row"><a class="btn g" data-a="99" href="#">Pay ₹99</a><a class="btn g" data-a="199" href="#">Pay ₹199</a></div>
+<p class="note">After paying, send a screenshot with your name to krishnarajput18511@gmail.com or on Instagram @krishnova_labs so we can confirm your payment. Check the name and UPI ID before you pay.</p></div></div></section>
+<script>
+var B="upi://pay?pa=krishnarajput18511@okicici&pn=krishnova_labs&tn=Krishnova%20Labs&cu=INR";
+document.querySelectorAll("[data-a]").forEach(function(a){a.href=B+"&am="+a.dataset.a});
+document.getElementById("cp").onclick=function(){var s=document.getElementById("st"),t="krishnarajput18511@okicici";
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){s.textContent="UPI ID copied."},function(){s.textContent="Copy failed. Select the UPI ID above and copy it."})};
+</script></main>
+<footer><div class="w"><span>© Krishnova Labs · Build. Automate. Learn. Grow.</span><span><a href="/services" style="margin-right:12px">Services</a><a href="/internships" style="margin-right:12px">Internships</a><a href="/products" style="margin-right:12px">Products</a><a href="/projects" style="margin-right:12px">Projects</a><a href="/about" style="margin-right:12px">About</a><a href="/contact" style="margin-right:12px">Contact</a><a href="/pay">Pay</a></span></div></footer>
+</body></html>
